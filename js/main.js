@@ -1,5 +1,5 @@
 let tuit_select = "";
-let tuit_url = "https://maximoospital.xyz/cornutron3000/";
+let tuit_url = "https://mospit.al/cornutron3000/";
 let modo = 0;
 let isDarkMode = true;
 const modos = [
@@ -48,13 +48,13 @@ function toggleMode() {
 	document.getElementById("nombrecred").classList.toggle('text-black');
 	document.getElementById("nombrecred").classList.toggle('text-white');
 	document.getElementById("nombrecred2").classList.toggle('text-black');
-	document.getElementById("nombrecred2").classList.toggle('text-white');	
+	document.getElementById("nombrecred2").classList.toggle('text-white');
   }
 
 function generate() {
 	// Reset
 	tuit_select = "";
-	tuit_url = "https://maximoospital.xyz/cornutron3000/";
+	tuit_url = "https://mospit.al/cornutron3000/";
 	document.getElementById("imagen").classList.add('hidden');
 	// Crea likes y visitas random
 	const likes = Math.floor(Math.random() * 90 + 10)
